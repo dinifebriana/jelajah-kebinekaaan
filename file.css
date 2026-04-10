@@ -1,0 +1,11 @@
+.txtInput{
+	font-size: 2.5em;
+	border: 4px solid #e9272b;
+	border-radius: 8px;
+	background-color: #eeeeee;
+}
+
+.txtInput:focus{
+	border-color: #ff00ffc;
+	background-color: #ffffff;
+}

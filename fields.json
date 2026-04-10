@@ -1,0 +1,793 @@
+{
+	"fields":[
+		{
+		"posX":227,
+		"posY":646
+		},
+		{
+		"posX":303,
+		"posY":646
+		},
+		{
+		"posX":380,
+		"posY":646
+		},
+		{
+		"posX":455,
+		"posY":646
+		},
+		{
+		"posX":492,
+		"posY":580
+		},
+		{
+		"posX":570,
+		"posY":580
+		},
+		{
+		"posX":644,
+		"posY":580
+		},
+		{
+		"posX":679,
+		"posY":646
+		},
+		{
+		"posX":756,
+		"posY":646
+		},
+		{
+		"posX":831,
+		"posY":646
+		},
+		{
+		"posX":906,
+		"posY":646
+		},
+		{
+		"posX":983,
+		"posY":646
+		},
+		{
+		"posX":1060,
+		"posY":646
+		},
+		{
+		"posX":1133,
+		"posY":646
+		},
+		{
+		"posX":1174,
+		"posY":580
+		},
+		{
+		"posX":1209,
+		"posY":514
+		},
+		{
+		"posX":1174,
+		"posY":450
+		},
+		{
+		"posX":1097,
+		"posY":450
+		},
+		{
+		"posX":1020,
+		"posY":450
+		},
+		{
+		"posX":943,
+		"posY":450
+		},
+		{
+		"posX":908,
+		"posY":514
+		},
+		{
+		"posX":832,
+		"posY":514
+		},
+		{
+		"posX":756,
+		"posY":514
+		},
+		{
+		"posX":719,
+		"posY":450
+		},
+		{
+		"posX":643,
+		"posY":450
+		},
+		{
+		"posX":567,
+		"posY":450
+		},
+		{
+		"posX":491,
+		"posY":450
+		},
+		{
+		"posX":416,
+		"posY":450
+		},
+		{
+		"posX":379,
+		"posY":514
+		},
+		{
+		"posX":303,
+		"posY":514
+		},
+		{
+		"posX":267,
+		"posY":450
+		},
+		{
+		"posX":303,
+		"posY":384
+		},
+		{
+		"posX":341,
+		"posY":318
+		},
+		{
+		"posX":416,
+		"posY":318
+		},
+		{
+		"posX":493,
+		"posY":318
+		},
+		{
+		"posX":568,
+		"posY":318
+		},
+		{
+		"posX":643,
+		"posY":318
+		},
+		{
+		"posX":719,
+		"posY":318
+		},
+		{
+		"posX":755,
+		"posY":254
+		},
+		{
+		"posX":831,
+		"posY":254
+		},
+		{
+		"posX":907,
+		"posY":254
+		},
+		{
+		"posX":982,
+		"posY":254
+		},
+		{
+		"posX":1019,
+		"posY":318
+		},
+		{
+		"posX":1096,
+		"posY":318
+		},
+		{
+		"posX":1173,
+		"posY":318
+		},
+		{
+		"posX":1209,
+		"posY":254
+		},
+		{
+		"posX":1173,
+		"posY":188
+		},
+		{
+		"posX":1095,
+		"posY":188
+		},
+		{
+		"posX":1058,
+		"posY":122
+		},
+		{
+		"posX":983,
+		"posY":122
+		},
+		{
+		"posX":908,
+		"posY":122
+		},
+		{
+		"posX":832,
+		"posY":122
+		},
+		{
+		"posX":757,
+		"posY":122
+		},
+		{
+		"posX":718,
+		"posY":56
+		},
+		{
+		"posX":642,
+		"posY":56
+		},
+		{
+		"posX":568,
+		"posY":56
+		},
+		{
+		"posX":530,
+		"posY":122
+		},
+		{
+		"posX":492,
+		"posY":188
+		},
+		{
+		"posX":416,
+		"posY":188
+		},
+		{
+		"posX":341,
+		"posY":188
+		},
+		{
+		"posX":302,
+		"posY":122
+		}
+	],
+	"players": [
+      	{
+			"name":"",
+            "position": -1,
+            "nextPosition": -1,
+            "lastPosition": -1
+        },
+        {
+			"name":"",
+            "position": -1,
+            "nextPosition": -1,
+            "lastPosition": -1
+        },
+        {
+			"name":"",
+            "position": -1,
+            "nextPosition": -1,
+            "lastPosition": -1
+        },
+        {
+			"name":"",
+            "position": -1,
+            "nextPosition": -1,
+            "lastPosition": -1
+        }
+    ],
+	"questions":[
+		{
+			"text": "Apa yang dimaksud dengan kebhinekaan dalam konteks Indonesia?",
+			"image": "",
+			"options":[
+				"Kesatuan dalam budaya",
+				"Kebhinekaan adalah keheterogenan",
+				"Kesamaan dalam budaya",
+				"Kediversitasan dalam budaya"
+			],
+			"answer":1
+		},
+		{
+			"text": "Sebutkan salah satu alasan mengapa Indonesia memiliki keragaman budaya yang kaya?",
+			"image": "",
+			"options":[
+				"Sejarah kolonialisme yang panjang",
+				"Geografi yang luas",
+				"Populasi yang sedikit",
+				"Pendidikan yang kurang berkembang"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Pancasila\" dalam konteks Indonesia?",
+			"image": "",
+			"options":[
+				"Pancake khas Indonesia",
+				"Lima prinsip dasar negara",
+				"Hidangan tradisional",
+				"Nama gurita laut"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Bhinneka Tunggal Ika\"?",
+			"image": "",
+			"options":[
+				"Bhinneka Tunggal Ika adalah nama ibu kota Indonesia",
+				"Bhinneka Tunggal Ika berarti \"Kesatuan dalam keberagaman\"",
+				"Bhinneka Tunggal Ika adalah nama presiden pertama Indonesia",
+				"Bhinneka Tunggal Ika adalah mata uang Indonesia"
+			],
+			"answer":1
+		},
+		{
+			"text": "Budaya Jawa, Sunda, dan Bali adalah contoh dari apa?",
+			"image": "",
+			"options":[
+				"Suku-suku Indonesia",
+				"Agama-agama Indonesia",
+				"Bahasa-bahasa Indonesia",
+				"Budaya-budaya daerah di Indonesia"
+			],
+			"answer":3
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Gotong Royong\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Pertunjukan musik tradisional",
+				"Kerja sama dan saling membantu",
+				"Pertandingan sepak bola",
+				"Jenis makanan khas"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa peran \"Badan Kerja Sama Negara-Negara Asia Tenggara\" (ASEAN) dalam mendukung keragaman di wilayah ini?",
+			"image": "",
+			"options":[
+				"Mempromosikan satu budaya dominan",
+				"Mendorong integrasi budaya",
+				"Mengabaikan keragaman budaya",
+				"Menekan perbedaan budaya"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Tari Kecak\" dari Bali?",
+			"image": "",
+			"options":[
+				"Tarian solo",
+				"Tari perang",
+				"Tari berkelompok dengan vokal",
+				"Tarian dengan hewan peliharaan"
+			],
+			"answer":2
+		},
+		{
+			"text": "Bagaimana \"Adat Istiadat\" berkontribusi terhadap keragaman budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Membatasi kebebasan individu",
+				"Mendorong homogenitas budaya",
+				"Mempertahankan kearifan lokal",
+				"Memaksakan nilai-nilai internasional"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Wayang Kulit\" dalam seni pertunjukan tradisional Indonesia?",
+			"image": "",
+			"options":[
+				"Seni lukis wayang",
+				"Boneka kulit untuk anak-anak",
+				"Pertunjukan drama dengan karakter-karakter wayang",
+				"Pertunjukan sulap"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Ketupat\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Jenis makanan yang dibungkus daun kelapa",
+				"Alat musik tradisional",
+				"Nama kucing khas Indonesia",
+				"Pakaian tradisional"
+			],
+			"answer":0
+		},
+		{
+			"text": "Di mana festival \"Pesta Kesenian Bali\" biasanya diadakan?",
+			"image": "",
+			"options":[
+				"Jakarta",
+				"Yogyakarta",
+				"Bali",
+				"Surabaya"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Tumpeng\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian tradisional",
+				"Upacara adat",
+				"Hidangan nasi berbentuk kerucut",
+				"Pahatan kayu"
+			],
+			"answer":2
+		},
+		{
+			"text": "Bagaimana budaya Indonesia dipengaruhi oleh agama-agama yang ada?",
+			"image": "",
+			"options":[
+				"Agama tidak memengaruhi budaya Indonesia",
+				"Agama menghapus keberagaman budaya",
+				"Agama mengarahkan norma dan nilai budaya",
+				"Agama tidak relevan dengan budaya"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Upacara Adat\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Upacara pernikahan",
+				"Upacara pemakaman",
+				"Upacara berdasarkan tradisi lokal",
+				"Upacara militer"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Batik\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Jenis senjata tradisional",
+				"Jenis tarian",
+				"Jenis kain dengan motif khas",
+				"Jenis makanan tradisional"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa peran seni dan musik dalam menjaga keragaman budaya di Indonesia?",
+			"image": "",
+			"options":[
+				"Memadukan semua budaya menjadi satu",
+				"Menciptakan homogenitas budaya",
+				"Mempertahankan dan merayakan keberagaman budaya",
+				"Mengabaikan budaya lokal"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Budaya Lisan\" dalam konteks Indonesia?",
+			"image": "",
+			"options":[
+				"Pertunjukan musik lisan",
+				"Tradisi lisan seperti dongeng dan nyanyian rakyat",
+				"Bahasa tertulis",
+				"Puisi lisan"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Adat Minangkabau\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Suku Minangkabau yang berasal dari Sumatra Barat",
+				"Pakaian tradisional Minangkabau",
+				"Upacara adat di pulau Jawa",
+				"Seni tari Minangkabau"
+			],
+			"answer":0
+		},
+		{
+			"text": "Bagaimana \"Keris\" berkontribusi terhadap budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Senjata tradisional dan simbol kekuasaan",
+				"Alat pertanian",
+				"Jenis tarian",
+				"Jenis makanan"
+			],
+			"answer":0
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Kuliner Nusantara\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Makanan khas suatu suku bangsa",
+				"Restoran cepat saji",
+				"Makanan dengan rasa internasional",
+				"Minuman mineral"
+			],
+			"answer":0
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Rupa\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Seni pertunjukan",
+				"Seni lukis dan patung",
+				"Seni tari",
+				"Seni musik"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Tari Saman\" dari Aceh?",
+			"image": "",
+			"options":[
+				"Tarian pernikahan",
+				"Tarian perang",
+				"Tarian religius dengan gerakan cepat",
+				"Tarian solo"
+			],
+			"answer":2
+		},
+		{
+			"text": "Suku Dayak adalah suku yang berasal dari?",
+			"image": "",
+			"options":[
+				"Kalimantan",
+				"Bali",
+				"Sulawesi",
+				"Sumatera"
+			],
+			"answer":0
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Budaya Betawi\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Budaya Jawa",
+				"Budaya asli Jakarta",
+				"Budaya Sumatra",
+				"Budaya Bali"
+			],
+			"answer":1
+		},
+		{
+			"text": "Bagaimana \"Upacara Ngaben\" di Bali berhubungan dengan budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Upacara pernikahan",
+				"Upacara pemakaman tradisional",
+				"Upacara panen padi",
+				"Upacara ulang tahun"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Karawitan\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Seni lukis",
+				"Seni musik tradisional Jawa",
+				"Seni tari",
+				"Seni sulap"
+			],
+			"answer":1
+		},
+		{
+			"text": "Bagaimana Indonesia merayakan Hari Kartini?",
+			"image": "",
+			"options":[
+				"Dengan pawai hewan peliharaan",
+				"Dengan mengenang pahlawan nasional",
+				"Dengan menggelar konser musik pop",
+				"Dengan festival kuliner"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Topeng\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Seni lukis",
+				"Seni tari dengan topeng tradisional",
+				"Seni sulap",
+				"Seni bermain teater"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Wayang Golek\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Seni lukis",
+				"Pertunjukan wayang dengan boneka kayu",
+				"Seni tari",
+				"Seni bermain musik"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Reog Ponorogo\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian pernikahan",
+				"Tarian perang dengan topeng hewan",
+				"Tarian berkelompok",
+				"Tarian solo"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Legong\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian perang",
+				"Tarian berkelompok dengan topeng",
+				"Tarian solo dengan gerakan halus",
+				"Tarian modern"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Kuda Lumping\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian perang",
+				"Tarian berkelompok dengan topeng hewan",
+				"Tarian berkelompok dengan gerakan menirukan kuda",
+				"Tarian solo dengan topeng"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Barong\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian pernikahan",
+				"Tarian perang dengan topeng singa",
+				"Tarian berkelompok dengan gerakan cepat",
+				"Tarian solo dengan gerakan halus"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Jaipong\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian pernikahan",
+				"Tarian perang",
+				"Tarian berkelompok dengan gerakan cepat",
+				"Tarian solo dengan topeng"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Seni Tari Piring\" dalam budaya Indonesia?",
+			"image": "",
+			"options":[
+				"Tarian pernikahan",
+				"Tarian perang",
+				"Tarian berkelompok dengan piring",
+				"Tarian solo dengan piring"
+			],
+			"answer":2
+		},
+		{
+			"text": "Apa yang dimaksud dengan kebhinekaan budaya?",
+			"image": "",
+			"options":[
+				"Kesatuan dalam budaya",
+				"Keheterogenan budaya",
+				"Kesamaan dalam budaya",
+				"Keberagaman dalam budaya"
+			],
+			"answer":3
+		},
+		{
+			"text": "Mengapa kebhinekaan budaya di Indonesia dianggap sebagai aset berharga?",
+			"image": "",
+			"options":[
+				"Keheterogenan budaya menyebabkan konflik",
+				"Kebhinekaan budaya meningkatkan persatuan dan toleransi",
+				"Kesamaan budaya membuat negara lebih stabil",
+				"Kediversitasan budaya tidak memiliki nilai positif"
+			],
+			"answer":1
+		},
+		{
+			"text": "Apa yang dimaksud dengan \"Bhinneka Tunggal Ika\" dalam konteks Indonesia?",
+			"image": "",
+			"options":[
+				"Satu jenis agama",
+				"Satu jenis bahasa",
+				"Satu jenis makanan",
+				"Kesatuan dalam keberagaman"
+			],
+			"answer":3
+		},
+		{
+			"text": "Bagaimana Pancasila mendukung prinsip kebhinekaan budaya di Indonesia?",
+			"image": "",
+			"options":[
+				"Pancasila mempromosikan satu budaya dominan",
+				"Pancasila mendorong homogenitas budaya",
+				"Pancasila menekankan pentingnya kediversitasan dalam budaya",
+				"Pancasila tidak relevan dengan kebhinekaan budaya"
+			],
+			"answer":2
+		},
+		{
+			"text": "Ini adalah rumah adat daerah?",
+			"image": "0",
+			"options":[
+				"Sumatera Barat",
+				"Riau",
+				"Kalimantan",
+				"Sulawesi"
+			],
+			"answer":0
+		},
+		{
+			"text": "Gambar tersebut merupakan rumah adat dari Papua yang sering disebut?",
+			"image": "1",
+			"options":[
+				"Tongkongan",
+				"Joglo",
+				"Walewangko",
+				"Honai"
+			],
+			"answer":3
+		},
+		{
+			"text": "Berikut adalah pakaian adat daerah?",
+			"image": "2",
+			"options":[
+				"Bali",
+				"Papua",
+				"Jawa Tengah",
+				"Betawi"
+			],
+			"answer":2
+		},
+		{
+			"text": "Alat musik tersebut bernama?",
+			"image": "3",
+			"options":[
+				"Angklung",
+				"Kendang",
+				"Kecapi",
+				"Rebab"
+			],
+			"answer":3
+		},
+		{
+			"text": "Disebut tari apakah gambar tersebut?",
+			"image": "4",
+			"options":[
+				"Tari Kecak",
+				"Tari Jaipong",
+				"Tari Saman",
+				"Tari Reog"
+			],
+			"answer":2
+		},
+		{
+			"text": "Candi Borobudur berada di?",
+			"image": "5",
+			"options":[
+				"Jawa Timur",
+				"Jakarta",
+				"Kalimantan",
+				"Jawa Tengah"
+			],
+			"answer":3
+		},
+		{
+			"text": "Senjata tradisional tersebut bernama?",
+			"image": "6",
+			"options":[
+				"Keris",
+				"Celurit",
+				"Mandau",
+				"Dohong"
+			],
+			"answer":0
+		}
+	]
+}
